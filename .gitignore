@@ -1,0 +1,60 @@
+# ============================================
+# Catálise FIDC → Pipefy - Git Ignore
+# ============================================
+
+# Variáveis de ambiente (CRÍTICO - nunca commitar!)
+.env
+.env.local
+.env.*.local
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+execution_logs.db
+
+# Binários Go
+/catalise-fidc-pipefy
+/catalise-pipefy
+/fidc-pipefy
+/main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Diretórios de build
+/bin/
+/dist/
+/build/
+
+# Arquivos de teste e cobertura
+*.test
+*.out
+coverage.html
+coverage.txt
+
+# IDE e editores
+.idea/
+.vscode/
+.cursor/rules/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs temporários
+*.log
+logs/
+
+# Arquivos baixados temporariamente (não deveriam existir, mas por segurança)
+*.zip
+*.csv
+
+# Vendor (se não usar go modules vendoring)
+# vendor/
+
+# Debug
+__debug_bin
